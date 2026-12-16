@@ -6,6 +6,8 @@
 
 - Development dependency `cross-spawn` 7.1.2 (GHSA-ghv9-86vm-4v8m critical, GHSA-m6qr-m48x-3xhh and
   GHSA-w3gc-668g-rf8f high); lockfile only, nothing in the published adapter changes.
+- License header tool: `globby` 11 under `sort-package-json` (an override; drops `glob` 7, GHSA-c6wh-w8c3-cv3g,
+  moderate); development only.
 
 ## 0.1.0 - 2026-11-06
 
