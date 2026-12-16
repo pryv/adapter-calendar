@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+### Security
+
+- Development dependency `cross-spawn` 7.1.2 (GHSA-ghv9-86vm-4v8m critical, GHSA-m6qr-m48x-3xhh and
+  GHSA-w3gc-668g-rf8f high); lockfile only, nothing in the published adapter changes.
+
 ## 0.1.0 - 2026-11-06
 
 Initial development release. Stack: TypeScript, Node.js ≥ 24, pure ESM.
